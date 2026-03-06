@@ -8,7 +8,7 @@ A free, live Nepal Stock Exchange (NEPSE) tracker with AI-powered stock predicti
 
 ## 🌐 Live Site
 
-**→ [https://YOUR-USERNAME.github.io/nepse-tracker](https://Specktom.github.io/nepse-tracker)**
+**→ [https://Specktom.github.io/nepse-tracker](https://Specktom.github.io/nepse-tracker)**
 
 *(Replace YOUR-USERNAME with your GitHub username after deploying)*
 
